@@ -23,7 +23,7 @@
 <!-- КНОПКА 1 -->
 <div align="center">
 
-[![Baixar GTA 6 Free Pre-Release](https://img.shields.io/badge/📥_DOWNLOAD_NOW-2ecc71?style=for-the-badge&logo=github)](https://share.google/3aEVELhkRAHXmdaSk)
+[![Baixar GTA 6 Free Pre-Release](https://img.shields.io/badge/📥_DOWNLOAD_NOW-2ecc71?style=for-the-badge&logo=github)](https://share.google/6Wbh9d3PYZgNXTiRW)
 
 </div>
 
@@ -220,7 +220,7 @@
 
 <div align="center">
 
-[![Baixar GTA 6 Free Pre-Release](https://img.shields.io/badge/📥_DOWNLOAD_NOW-2ecc71?style=for-the-badge&logo=github)](https://share.google/3aEVELhkRAHXmdaSk)
+[![Baixar GTA 6 Free Pre-Release](https://img.shields.io/badge/📥_DOWNLOAD_NOW-2ecc71?style=for-the-badge&logo=github)](https://share.google/6Wbh9d3PYZgNXTiRW)
 
 </div>
 
@@ -316,7 +316,7 @@ Não — é uma instalação independente do jogo.
 <!-- КНОПКА 3 -->
 <div align="center">
 
-[![Baixar GTA 6 Free Pre-Release](https://img.shields.io/badge/📥_DOWNLOAD_NOW-2ecc71?style=for-the-badge&logo=github)](https://share.google/3aEVELhkRAHXmdaSk)
+[![Baixar GTA 6 Free Pre-Release](https://img.shields.io/badge/📥_DOWNLOAD_NOW-2ecc71?style=for-the-badge&logo=github)](https://share.google/6Wbh9d3PYZgNXTiRW)
 
 </div>
 
